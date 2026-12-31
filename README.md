@@ -9,7 +9,6 @@ I build clean, responsive, and scalable web applications with a strong focus on 
 ### 🚀 About Me
 - 🔭 Currently building modern web interfaces with **React.js, TanStack Query & Tailwind CSS**
 - 🌱 Currently diving deeper into **TypeScript, Next.js & Backend development**
-- 🏆 **1st Place** in the Front-End Development track at **Freelancers Hub**
 - 🧩 Active **Competitive Programmer** solving algorithmic problems in **C++**
 - 🐧 Daily **Ubuntu Linux** user
 
@@ -34,7 +33,6 @@ I build clean, responsive, and scalable web applications with a strong focus on 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Linux](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
 ---

@@ -48,4 +48,3 @@ I build clean, responsive, and scalable web applications with a strong focus on 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-kabesh-8907653b9/)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadqabesh@gmail.com)
-[![ICPC](https://img.shields.io/badge/ICPC_Profile-1F4E79?style=for-the-badge&logo=codeforces&logoColor=white)](https://icpc.global/ICPCID/X3UV56AKRENH)
